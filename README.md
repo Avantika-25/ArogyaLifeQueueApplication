@@ -92,7 +92,5 @@ In medical emergencies, disconnected communication channels lead to fatal delays
 ---
 
 ## 👩‍💻 Project by : 
-**Department of Computer Science — Prof. Ram Meghe College of Engineering and Management, Badnera (2025–26)**
-
 * **Developers:** Avantika Sudhir Vidhate
 
