@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/dialog_prescription.xml
+     Used in DoctorConsultationsActivity when doctor taps
+     "Add Prescription & Complete" -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter medicines, dosage and any instructions for the patient."
+        android:textSize="13sp"
+        android:textColor="@color/colorDarkText"
+        android:layout_marginBottom="14dp" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Prescription / Notes *"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_prescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textMultiLine"
+            android:lines="5"
+            android:maxLines="10"
+            android:gravity="top|start"
+            android:hint="e.g. Tab. Aspirin 75mg once daily after food&#10;Tab. Atorvastatin 10mg at night&#10;Avoid fatty foods. Follow up after 2 weeks." />
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

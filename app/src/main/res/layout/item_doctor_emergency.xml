@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/item_doctor_emergency.xml -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/white"
+    app:strokeColor="#FFD6D6"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Row 1: Emergency type + time -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/tv_emergency_type"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🚨  Heart Attack"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorDarkText" />
+
+            <TextView
+                android:id="@+id/tv_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5m ago"
+                android:textSize="11sp"
+                android:textColor="@color/colorDarkText"
+                android:background="@drawable/badge_outline"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp" />
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#FFF0F0"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Row 2: Patient name -->
+        <TextView
+            android:id="@+id/tv_patient_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤  Patient Name"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorDarkText"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Row 3: Mobile -->
+        <TextView
+            android:id="@+id/tv_patient_mobile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📞  9876543210"
+            android:textSize="13sp"
+            android:textColor="@color/colorDarkText"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Row 4: Blood group (hidden when empty) -->
+        <TextView
+            android:id="@+id/tv_blood_group"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🩸  Blood: A+"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorDarkText"
+            android:layout_marginBottom="4dp"
+            android:visibility="gone" />
+
+        <!-- Row 5: Hospital -->
+        <TextView
+            android:id="@+id/tv_hospital_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏥  City Hospital"
+            android:textSize="12sp"
+            android:textColor="@color/colorDarkText"
+            android:layout_marginBottom="12dp" />
+
+        <!-- View Details button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_view_details"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="VIEW DETAILS &amp; UPDATE"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/colorDarkText"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_arrow_right"
+            app:iconGravity="end"
+            app:iconTint="@color/white" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

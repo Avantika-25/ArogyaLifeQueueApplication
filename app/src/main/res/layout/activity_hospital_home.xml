@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/colorLightGray">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <!-- Header -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:cardCornerRadius="12dp"
+            app:cardElevation="4dp" android:layout_marginBottom="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@color/colorHospital" android:padding="20dp" android:orientation="vertical">
+                <TextView android:id="@+id/tvHospitalName" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Hospital Name"
+                    android:textSize="22sp" android:textStyle="bold" android:textColor="@color/white"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Hospital Administration Dashboard" android:textSize="13sp"
+                    android:textColor="#CCFFFFFF" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Stats Row -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="20dp">
+
+            <androidx.cardview.widget.CardView android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_weight="1" app:cardCornerRadius="10dp" app:cardElevation="3dp"
+                android:layout_marginEnd="8dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:orientation="vertical" android:background="#FFF9C4">
+                    <TextView android:id="@+id/tvPendingDoctors" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 Pending"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/colorOrange"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Doctors" android:textSize="11sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_weight="1" app:cardCornerRadius="10dp" app:cardElevation="3dp"
+                android:layout_marginEnd="8dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:orientation="vertical" android:background="#FFEBEE">
+                    <TextView android:id="@+id/tvActiveEmergencies" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 Active"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/colorEmergency"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Emergencies" android:textSize="11sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_weight="1" app:cardCornerRadius="10dp" app:cardElevation="3dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:orientation="vertical" android:background="#E8F5E9">
+                    <TextView android:id="@+id/tvAmbulances" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 Total"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/colorGreen"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Ambulances" android:textSize="11sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+        <!-- Navigation Cards -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Management" android:textSize="16sp" android:textStyle="bold"
+            android:textColor="@color/colorDarkText" android:layout_marginBottom="12dp"/>
+
+        <!-- Emergencies -->
+        <androidx.cardview.widget.CardView android:id="@+id/cardEmergencies"
+            android:layout_width="match_parent" android:layout_height="64dp"
+            app:cardCornerRadius="10dp" app:cardElevation="3dp" android:layout_marginBottom="10dp"
+            android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🚨" android:textSize="28sp" android:layout_marginEnd="16dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Emergency Management" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/colorDarkText"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="View and respond to patient emergencies" android:textSize="12sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="24sp" android:textColor="@color/colorGray"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Queue & Bed Management -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardQueue"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="3dp"
+            android:layout_marginBottom="10dp"
+            android:foreground="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🛏️"
+                    android:textSize="28sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Queue &amp; Bed Management"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorDarkText"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Track beds, queue &amp; waiting time"
+                        android:textSize="12sp"
+                        android:textColor="@color/colorGray"/>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="›"
+                    android:textSize="24sp"
+                    android:textColor="@color/colorGray"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <!-- Doctors -->
+        <androidx.cardview.widget.CardView android:id="@+id/cardDoctors"
+            android:layout_width="match_parent" android:layout_height="64dp"
+            app:cardCornerRadius="10dp" app:cardElevation="3dp" android:layout_marginBottom="10dp"
+            android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="👨‍⚕️" android:textSize="28sp" android:layout_marginEnd="16dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Manage Doctors" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/colorDarkText"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Approve/reject doctor registrations" android:textSize="12sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="24sp" android:textColor="@color/colorGray"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Ambulances -->
+        <androidx.cardview.widget.CardView android:id="@+id/cardAmbulances"
+            android:layout_width="match_parent" android:layout_height="64dp"
+            app:cardCornerRadius="10dp" app:cardElevation="3dp" android:layout_marginBottom="10dp"
+            android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🚑" android:textSize="28sp" android:layout_marginEnd="16dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Manage Ambulances" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/colorDarkText"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Add and track your ambulance fleet" android:textSize="12sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="24sp" android:textColor="@color/colorGray"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Learning -->
+        <androidx.cardview.widget.CardView android:id="@+id/cardLearning"
+            android:layout_width="match_parent" android:layout_height="64dp"
+            app:cardCornerRadius="10dp" app:cardElevation="3dp" android:layout_marginBottom="10dp"
+            android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🎓" android:textSize="28sp" android:layout_marginEnd="16dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Learning Content" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/colorDarkText"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Upload videos, add quizzes and articles" android:textSize="12sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="24sp" android:textColor="@color/colorGray"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Profile -->
+        <androidx.cardview.widget.CardView android:id="@+id/cardProfile"
+            android:layout_width="match_parent" android:layout_height="64dp"
+            app:cardCornerRadius="10dp" app:cardElevation="3dp" android:layout_marginBottom="10dp"
+            android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="⚙️" android:textSize="28sp" android:layout_marginEnd="16dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Hospital Profile" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/colorDarkText"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Update hospital info and settings" android:textSize="12sp" android:textColor="@color/colorGray"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="24sp" android:textColor="@color/colorGray"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

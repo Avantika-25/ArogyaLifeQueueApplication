@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/item_emergency_request.xml -->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/white">
+
+    <!-- Red left accent stripe -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <View
+            android:layout_width="5dp"
+            android:layout_height="match_parent"
+            android:background="@color/colorDarkText" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- Row 1: type + time -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="6dp">
+
+                <TextView
+                    android:id="@+id/tv_emergency_type"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🚨 Heart Attack"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorDarkText" />
+
+                <TextView
+                    android:id="@+id/tv_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2 min ago"
+                    android:textSize="11sp"
+                    android:textColor="@color/colorDarkText" />
+            </LinearLayout>
+
+            <!-- Patient name -->
+            <TextView
+                android:id="@+id/tv_patient_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Patient: John Doe"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorDarkText"
+                android:layout_marginBottom="2dp" />
+
+            <!-- Patient mobile -->
+            <TextView
+                android:id="@+id/tv_patient_mobile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📞 9876543210"
+                android:textSize="13sp"
+                android:textColor="@color/colorDarkText"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Ambulance tag -->
+            <TextView
+                android:id="@+id/tv_ambulance_tag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🚑 Ambulance Requested"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorDarkText"
+                android:visibility="gone"
+                android:layout_marginBottom="2dp" />
+
+            <!-- Doctor tag (shown after assignment) -->
+            <TextView
+                android:id="@+id/tv_doctor_tag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👨‍⚕️ Dr. Smith"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorGreen"
+                android:visibility="gone"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Action buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_accept"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="Accept"
+                    android:backgroundTint="@color/colorGreen"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="6dp" />
+
+                <Button
+                    android:id="@+id/btn_view_map"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="Map"
+                    android:backgroundTint="@color/colorPrimary"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="6dp" />
+
+                <Button
+                    android:id="@+id/btn_call"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:text="Call"
+                    android:backgroundTint="@color/colorAccent"
+                    android:textColor="@color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

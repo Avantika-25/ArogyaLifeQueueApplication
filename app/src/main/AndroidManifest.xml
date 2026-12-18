@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.arogyalifequeueapplication">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/medi_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MediSwift"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.hospital.BedAllocationDashboardActivity"
+            android:exported="false" />
+        <!-- SPLASH -->
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.common.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MediSwift.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- ROLE SELECT -->
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.common.RoleSelectActivity"
+            android:exported="false" /> <!-- ── PATIENT ── -->
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.auth.PatientLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.auth.PatientRegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.PatientHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.PatientEmergencyActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.PatientConsultantActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.PatientLearningActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.PatientProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.ArticleDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.QuizActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.patient.CertificatesActivity"
+            android:exported="false" /> <!-- ── DOCTOR ── -->
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.auth.DoctorLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.auth.DoctorRegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.doctor.DoctorHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.doctor.DoctorProfileActivity"
+            android:exported="false" /> <!-- ── HOSPITAL ADMIN ── -->
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.auth.HospitalLoginActivity"
+            android:exported="false" />
+<!--        <activity android:name=".activities.hospital.AdminBedManagementActivity"-->
+<!--            android:exported="false"/>-->
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.auth.HospitalRegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.hospital.HospitalHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.hospital.HospitalEmergencyActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.hospital.ManageDoctorsActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.hospital.ManageAmbulancesActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.hospital.ManageLearningActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.arogyalifequeueapplication.activities.hospital.HospitalProfileActivity"
+            android:exported="false" /> <!-- Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDXKrtmMVOvzYhO9YDMYIdILpIThd8WW3w" />
+    </application>
+
+</manifest>

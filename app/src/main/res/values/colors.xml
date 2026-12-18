@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#E53935</color>
+    <color name="colorPrimaryDark">#B71C1C</color>
+    <color name="colorAccent">#FF5252</color>
+    <color name="white">#FFFFFF</color>
+    <color name="colorGray">#9E9E9E</color>
+    <color name="colorLightGray">#F5F5F5</color>
+    <color name="colorDarkText">#212121</color>
+    <color name="colorGreen">#43A047</color>
+    <color name="colorOrange">#FB8C00</color>
+    <color name="colorBlue">#1E88E5</color>
+    <color name="colorEmergency">#D32F2F</color>
+    <color name="colorDoctor">#1565C0</color>
+    <color name="colorHospital">#2E7D32</color>
+    <color name="statusBarColor">#B71C1C</color>
+    <color name="windowBackground">#FAFAFA</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <!-- Notification card backgrounds -->
+    <color name="notif_bg_default">#FFFFFF</color>
+    <color name="notif_bg_approved">#E8F5E9</color>
+    <color name="notif_bg_rejected">#FFEBEE</color>
+    <color name="notif_bg_emergency">#FFF3E0</color>
+    <color name="red_full">#EB5757</color>
+    <color name="orange_half">#F2994A</color>
+    <color name="blue_free">#2F80ED</color>
+</resources>

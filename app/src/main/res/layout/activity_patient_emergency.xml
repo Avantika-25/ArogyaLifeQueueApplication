@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorLightGray">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <!-- SOS Banner -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp" app:cardElevation="6dp" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@color/colorEmergency" android:padding="20dp" android:gravity="center" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🚨 EMERGENCY SOS" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/white"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Select health issue, find nearest hospital, send SOS" android:textSize="12sp" android:textColor="#CCFFFFFF" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Location Status -->
+        <TextView android:id="@+id/tvLocationStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📍 Fetching location..." android:textColor="@color/colorGray" android:textSize="13sp" android:layout_marginBottom="16dp"/>
+
+        <!-- Health Issue Selection -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Select Health Issue" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/colorDarkText" android:layout_marginBottom="8dp"/>
+
+        <Spinner android:id="@+id/spinnerHealthIssue" android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/spinner_bg" android:layout_marginBottom="16dp" android:padding="8dp"/>
+
+        <!-- Find Hospitals -->
+        <Button android:id="@+id/btnFindHospitals" android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="🏥 Find Nearby Hospitals" android:backgroundTint="@color/colorBlue"
+            android:textColor="@color/white" style="@style/Widget.MaterialComponents.Button" android:layout_marginBottom="16dp"/>
+
+        <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal" android:visibility="gone" android:layout_marginBottom="8dp"/>
+
+        <!-- Hospital Selection (shown after fetch) -->
+        <LinearLayout android:id="@+id/layoutHospitals" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Select Hospital" android:textSize="15sp" android:textStyle="bold"
+                android:textColor="@color/colorDarkText" android:layout_marginBottom="8dp"/>
+
+            <Spinner android:id="@+id/spinnerHospitals" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/spinner_bg" android:layout_marginBottom="16dp" android:padding="8dp"/>
+
+            <!-- Ambulance Toggle -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="20dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="🚑 Request Ambulance" android:textSize="15sp" android:textColor="@color/colorDarkText"/>
+                <Switch android:id="@+id/switchAmbulance" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:checked="false" android:thumbTint="@color/colorPrimary"/>
+            </LinearLayout>
+
+            <!-- SOS Button -->
+            <Button android:id="@+id/btnSendSOS" android:layout_width="match_parent" android:layout_height="64dp"
+                android:text="🆘 SEND SOS" android:backgroundTint="@color/colorEmergency"
+                android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold"
+                style="@style/Widget.MaterialComponents.Button"/>
+        </LinearLayout>
+
+        <!-- Emergency Contacts Reminder -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp" app:cardElevation="2dp" android:layout_marginTop="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:padding="14dp" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📞 Emergency Numbers" android:textSize="14sp" android:textStyle="bold" android:textColor="@color/colorPrimary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="• Ambulance: 108\n• Police: 100\n• Fire: 101\n• National Emergency: 112"
+                    android:textSize="13sp" android:textColor="@color/colorDarkText" android:layout_marginTop="6dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvHospitals" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>

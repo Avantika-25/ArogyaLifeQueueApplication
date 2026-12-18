@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:strokeColor="#EEEEEE"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/tv_status_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PENDING"
+                android:textColor="@color/white"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:background="@drawable/badge_pending"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:layout_marginEnd="10dp"/>
+
+            <TextView
+                android:id="@+id/tv_doctor_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Dr. John Smith"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorPrimaryDark"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="5dp">
+
+            <ImageView
+                android:src="@drawable/ic_stethoscope"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                app:tint="@color/colorPrimary"
+                android:layout_marginEnd="6dp"/>
+
+            <TextView
+                android:id="@+id/tv_specialty"
+                android:text="Cardiologist"
+                android:textSize="13sp"
+                android:textColor="@color/colorPrimary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="5dp">
+
+            <ImageView
+                android:src="@drawable/ic_document"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                app:tint="@color/colorDarkText"
+                android:layout_marginEnd="6dp"/>
+
+            <TextView
+                android:id="@+id/tv_license_number"
+                android:text="License: MH-12345"
+                android:textSize="13sp"
+                android:textColor="@color/colorDarkText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="5dp">
+
+            <ImageView
+                android:src="@drawable/ic_call"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                app:tint="@color/colorDarkText"
+                android:layout_marginEnd="6dp"/>
+
+            <TextView
+                android:id="@+id/tv_mobile"
+                android:text="9876543210"
+                android:textSize="12sp"
+                android:textColor="@color/colorDarkText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="5dp">
+
+            <ImageView
+                android:src="@drawable/ic_mail"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                app:tint="@color/colorPrimaryDark"
+                android:layout_marginEnd="6dp"/>
+
+            <TextView
+                android:id="@+id/tv_email"
+                android:text="doctor@email.com"
+                android:textSize="12sp"
+                android:textColor="@color/colorDarkText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/tv_registered_at"
+            android:text="Registered: 2024-01-01"
+            android:textSize="11sp"
+            android:textColor="@color/colorLightGray"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="14dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_view_license"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="License"
+                app:icon="@drawable/ic_document"
+                app:iconGravity="textStart"
+                app:backgroundTint="#E3F2FD"
+                android:textColor="@color/colorPrimary"
+                android:textSize="12sp"
+                android:layout_marginEnd="6dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_approve"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="Approve"
+                app:icon="@drawable/ic_ckeck"
+                app:backgroundTint="@color/colorGreen"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginEnd="6dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reject"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="Reject"
+                app:icon="@drawable/ic_close"
+                app:backgroundTint="@color/colorPrimaryDark"
+                android:textColor="@color/white"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
